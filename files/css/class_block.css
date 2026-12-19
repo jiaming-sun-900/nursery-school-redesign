@@ -1,0 +1,146 @@
+/* "What's Happening in Our Class" block at the top of each classroom page */
+.class-happening {
+    border: 2px solid #007360;
+    border-radius: 6px;
+    background-color: #f3f8f6;
+    padding: 16px 22px;
+    margin: 16px 0 28px 0;
+}
+
+.class-happening h2 {
+    color: #007360;
+    margin-bottom: 0.6em;
+}
+
+.class-happening-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.class-happening-col {
+    flex: 1 1 200px;
+}
+
+.class-happening-col h3 {
+    font-size: 1.05em;
+    margin-bottom: 0.4em;
+}
+
+.class-happening ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.class-happening li {
+    margin-bottom: 0.45em;
+    line-height: 1.35;
+}
+
+.class-happening a {
+    color: #a51417;
+}
+
+/* Teachers at the top of each classroom page: compact cards side by side (same card markup
+   as before, smaller photo) */
+.class-teachers {
+    margin: 8px 0 8px 0;
+}
+
+.class-teachers h2 {
+    margin-bottom: 0.4em;
+}
+
+.class-teachers-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.class-teachers .individual-staff-member {
+    flex: 1 1 300px;
+    width: auto;
+    padding: 14px 18px;
+    margin-bottom: 0;
+}
+
+.class-teachers .individual-staff-member-inner-div {
+    gap: 18px;
+}
+
+.class-teachers .individual-staff-member-inner-div img {
+    width: 84px;
+    height: 116px;
+}
+
+.class-teachers .individual-staff-member-data h3 {
+    margin: 0 0 6px 0;
+    font-size: 1.3rem;
+}
+
+/* What's Happening: three equal white cards; this month's topics (from the latest newsletter)
+   come first */
+.class-happening-col {
+    background-color: #fff;
+    border: 1px solid #c9ddd7;
+    border-radius: 4px;
+    padding: 14px 18px;
+}
+
+.class-happening .class-happening-col h3 {
+    font-family: "Libre Baskerville", "Times New Roman", serif;
+    font-size: 1.15em;
+    font-weight: 700;
+    color: #3d3d3d;
+    line-height: 1.35;
+    margin: 0 0 6px 0;
+}
+
+.class-col-note {
+    font-size: 0.95em;
+    color: #555;
+    margin: 0 0 10px 0;
+    line-height: 1.4;
+}
+
+.class-happening-col a {
+    font-weight: 600;
+}
+
+.class-happening .class-topics {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.class-happening .class-topics li {
+    margin: 0;
+    padding: 3px 11px;
+    font-size: 0.95em;
+    background-color: #007360;
+    color: #fff;
+    border-radius: 999px;
+    font-weight: 600;
+}
+
+/* Topics card is wider so the topic tags sit on one line */
+.class-happening-col.class-month {
+    flex: 2 1 400px;
+}
+
+/* Newsletter links: one quiet line under What's Happening */
+.class-newsletters {
+    font-size: 1.05em;
+    margin: -12px 0 28px 0;
+}
+
+.class-newsletters a {
+    color: #a51417;
+}
+
+.class-newsletters span {
+    margin: 0 8px;
+    color: #888;
+}

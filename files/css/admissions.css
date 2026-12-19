@@ -1,0 +1,97 @@
+@import url("common.css");
+@import url("side_menu.css");
+
+/* Accepted? Here's How to Finalize Your Child's Place: numbered steps joined by a line, no box */
+.secure-spot {
+    margin: 0 0 36px 0;
+}
+
+.secure-spot ol.steps {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    counter-reset: step;
+}
+
+.secure-spot ol.steps > li {
+    counter-increment: step;
+    position: relative;
+    padding: 0 0 28px 60px;
+}
+
+/* line from one number to the next */
+.secure-spot ol.steps > li:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    left: 19px;
+    top: 44px;
+    bottom: 4px;
+    width: 2px;
+    background-color: #dadada;
+}
+
+.secure-spot ol.steps > li::before {
+    content: counter(step);
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    text-align: center;
+    border-radius: 50%;
+    background-color: #3d3d3d;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.secure-spot h3 {
+    font-size: 22px;
+    font-weight: 600;
+    color: #3d3d3d;
+    line-height: 40px;
+    margin: 0 0 6px 0;
+}
+
+.secure-spot p {
+    font-size: 18px;
+    line-height: 1.5;
+    margin-bottom: 0.6em;
+}
+
+.form-table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 12px;
+}
+
+.form-table th,
+.form-table td {
+    border: 1px solid #dadada;
+    padding: 12px 16px;
+    text-align: left;
+    vertical-align: top;
+    font-size: 17px;
+    line-height: 1.45;
+}
+
+.form-table thead th {
+    background-color: #3d3d3d;
+    border-color: #3d3d3d;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.form-table td:first-child {
+    width: 42%;
+}
+
+.form-table a {
+    font-weight: 600;
+}
+
+main a {
+    color: #a51417;
+}

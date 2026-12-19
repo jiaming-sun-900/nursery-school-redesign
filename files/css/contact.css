@@ -1,0 +1,46 @@
+@import url("common.css");
+@import url("side_menu.css");
+
+/* One table: label column on a dark band, values large on white */
+.contact-table {
+    border-collapse: collapse;
+    width: 100%;
+    max-width: 760px;
+}
+
+.contact-table th,
+.contact-table td {
+    border: 1px solid #dadada;
+    padding: 18px 24px;
+    text-align: left;
+    vertical-align: top;
+    line-height: 1.5;
+}
+
+.contact-table th {
+    width: 150px;
+    background-color: #3d3d3d;
+    border-color: #3d3d3d;
+    border-bottom-color: #5a5a5a;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding-top: 22px; /* label sits on the first line of the larger value text */
+}
+
+.contact-table td {
+    color: #3d3d3d;
+    font-size: 20px;
+}
+
+.contact-table a {
+    color: #a51417;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.contact-table a:hover {
+    text-decoration: none;
+}

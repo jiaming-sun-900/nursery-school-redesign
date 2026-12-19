@@ -1,0 +1,155 @@
+@import url("common.css");
+@import url("side_menu.css");
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* One centered reading column, same language as the other pages:
+   serif h2s, 2px separators between sections, 1px boxes */
+main.co-page {
+    max-width: 1100px;
+    line-height: 1.6;
+}
+
+.co-page a {
+    color: #a51417;
+}
+
+.co-page ul {
+    margin: 0.6em 0 1em;
+    padding-left: 22px;
+}
+
+.co-page li {
+    font-size: 1.1em;
+    margin-bottom: 0.5em;
+}
+
+/* Related pages: three large link cards right under the intro */
+.related-pages {
+    margin: 20px 0 24px 0;
+}
+
+.related-pages h2 {
+    font-size: 1.2rem;
+    margin: 0 0 10px 0;
+}
+
+.related-pages ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.related-pages li {
+    margin: 0;
+    font-size: 1em;
+}
+
+.related-pages li a {
+    display: block;
+    height: 100%;
+    box-sizing: border-box;
+    border: 1px solid #dadada;
+    padding: 18px 20px;
+    font-family: "Libre Baskerville", "Times New Roman", serif;
+    font-size: 1.15rem;
+    line-height: 1.4;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background-color 0.15s, transform 0.15s;
+}
+
+.related-pages li a:hover {
+    background-color: #f4f4f4;
+    transform: translateY(-2px);
+}
+
+/* In-page links: a plain row of links that sticks under the header */
+.jump-nav {
+    position: sticky;
+    top: 50px;
+    z-index: 99;
+    background: #fff;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 28px;
+    padding: 12px 0;
+    border-top: 2px solid #dadada;
+    border-bottom: 2px solid #dadada;
+    margin-bottom: 8px;
+}
+
+.jump-nav a {
+    font-size: 17px;
+    font-weight: 600;
+    color: #3d3d3d;
+    text-decoration: none;
+}
+
+.jump-nav a:hover {
+    color: #a51417;
+    text-decoration: underline;
+}
+
+/* Sections */
+.curriculum-section {
+    scroll-margin-top: 140px;
+    padding: 24px 0 8px;
+}
+
+.curriculum-section + .curriculum-section {
+    border-top: 2px solid #dadada;
+}
+
+.curriculum-section h2 {
+    font-family: "Libre Baskerville", "Times New Roman", serif;
+    font-size: 1.5rem;
+    color: #3d3d3d;
+    margin: 0 0 0.5em;
+}
+
+.curriculum-section h3 {
+    font-size: 1.15rem;
+    color: #3d3d3d;
+    margin: 1em 0 0.3em;
+}
+
+.curriculum-section p {
+    font-size: 1.1em;
+}
+
+/* Philosophy: text with the two photos beside it */
+.co-philosophy {
+    display: grid;
+    grid-template-columns: 1fr 260px;
+    gap: 32px;
+    align-items: start;
+}
+
+.curriculum-images {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.curriculum-images img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+
+/* Gross / Fine motor lists side by side */
+.co-two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+}
+
+.co-two-col h3 {
+    margin-top: 0;
+}

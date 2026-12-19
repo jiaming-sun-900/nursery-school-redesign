@@ -1,0 +1,82 @@
+.footer {
+    display: block !important;
+    font-family: "Source Sans Pro", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.6;
+    padding: 10px 0;
+    margin-bottom: 0;
+    background-color: #3d3d3d;
+    color: #fff;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Sticky footer: on short pages the footer sits at the bottom of the window instead of
+   floating under the content. #html-loc (the wrapper's page container, below the 43px MTurk
+   banner) is at least as tall as the rest of the window, and the footer's <ts-load> element
+   takes up the leftover space above it. On long pages nothing changes. */
+#html-loc {
+    display: flex;
+    flex-direction: column;
+    min-height: calc(100vh - 43px);
+}
+
+#html-loc > ts-load:has(> footer) {
+    margin-top: auto;
+}
+
+/* Footer row lines up with the header: same 4% side padding as the header row and the
+   WashU branding bar */
+.footer > .container {
+    width: auto;
+    max-width: none;
+    padding: 0 4%;
+}
+
+/* One slim row: community links on the left, copyright on the right. On narrow windows
+   the copyright wraps below. */
+.footer-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    column-gap: 40px;
+    row-gap: 6px;
+}
+
+.footer-links {
+    font-size: 15px;
+}
+
+.footer-links span {
+    margin: 0 6px;
+    color: #9a9a9a;
+}
+
+.footer-copyright {
+    font-size: 13px;
+    color: #c8c8c8;
+    white-space: nowrap;
+}
+
+/* Footer links: no underline; a thin translucent line that turns solid on hover */
+footer a {
+    color: white;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+    transition: border-color 0.2s ease;
+}
+
+footer a:hover,
+footer a:focus-visible {
+    border-bottom-color: #fff;
+}
+
+
+.footer-links a {
+    color: #fff;
+}
+
+.footer-row p {
+    margin: 0;
+}

@@ -1,0 +1,140 @@
+@import url("common.css");
+@import url("side_menu.css");
+
+main.tuition-page {
+    max-width: 1000px;
+}
+
+.tuition-section {
+    border-top: 2px solid #dadada;
+    padding-top: 18px;
+    margin-top: 28px;
+}
+
+.tuition-section h2 {
+    font-family: "Libre Baskerville", "Times New Roman", serif;
+    font-size: 1.5rem;
+    color: #3d3d3d;
+    margin-bottom: 0.5em;
+}
+
+.tuition-section p {
+    font-size: 1.15em;
+    line-height: 1.5;
+    margin-bottom: 0.8em;
+}
+
+/* Rates: dark header row and label column, values on white */
+.rate-table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 0.5em 0 1em;
+}
+
+.rate-table th,
+.rate-table td {
+    border: 1px solid #dadada;
+    padding: 16px 22px;
+    text-align: left;
+    vertical-align: top;
+    line-height: 1.5;
+}
+
+.rate-table th {
+    background-color: #3d3d3d;
+    border-color: #5a5a5a;
+    color: #fff;
+    font-weight: 600;
+}
+
+.rate-table th[scope="row"] {
+    width: 35%;
+}
+
+.rate-table td {
+    background-color: #fff;
+    color: #3d3d3d;
+    font-size: 1.15em;
+}
+
+.bear-tracks-rates {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.rate-note {
+    color: #555;
+    font-size: 1em !important;
+}
+
+.rate-note a {
+    color: #a51417;
+}
+
+.mail-address {
+    display: inline-block;
+    border: 1px solid #dadada;
+    padding: 16px 22px;
+    font-style: normal;
+    font-size: 1.15em;
+    line-height: 1.6;
+}
+
+/* Answers people come for: deposit rule, monthly amounts, how to pay */
+.deposit-text {
+    font-size: 1.45em !important;
+    color: #3d3d3d;
+}
+
+.rate-table tr.main-rate th,
+.rate-table tr.main-rate td {
+    font-size: 1.35em;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.rate-table tr.main-rate td {
+    font-weight: 600;
+}
+
+.pay-ways {
+    font-size: 1.45em !important;
+    font-weight: 600;
+    color: #3d3d3d;
+}
+
+/* Deposit and how to pay side by side, rates right below */
+.tuition-top {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 48px;
+}
+
+.mail-address {
+    font-size: 1.05em;
+    line-height: 1.5;
+    padding: 12px 18px;
+}
+
+/* Keep the monthly rates inside the first screen */
+.tuition-page h1 {
+    margin-bottom: 0;
+}
+
+.tuition-section {
+    margin-top: 16px;
+    padding-top: 12px;
+}
+
+.tuition-section h2 {
+    margin-bottom: 0.3em;
+}
+
+.rate-table th,
+.rate-table td,
+.rate-table tr.main-rate th,
+.rate-table tr.main-rate td {
+    padding-top: 12px;
+    padding-bottom: 12px;
+}

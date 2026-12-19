@@ -1,0 +1,119 @@
+.staff-qualifications {
+    font-size: 1.2rem;
+    line-height: 1.2;
+    font-weight: 400;
+    word-wrap: normal;
+}
+
+.staff-details {
+    font-size: 1.0rem;
+    line-height: 1.0;
+    font-weight: 400;
+    word-wrap: normal;
+}
+
+.staff-email {
+    color: #a51417;
+    text-decoration: underline solid #a51417;
+}
+
+.staff-classroom,
+.staff-tenure {
+    font-size: 1.0rem;
+    line-height: 1.2;
+    font-weight: 400;
+    word-wrap: normal;
+    margin-top: 0.25em;
+}
+
+.staff-classroom {
+    font-weight: 600;
+}
+
+/* Teacher card on the class pages and at the top of each staff member's page. Same look as
+   the cards on the Staff page (staff.css): photo left, name, then classroom/tenure, then
+   qualifications in gray. */
+.individual-staff-member {
+    width: 100%;
+    padding: 24px;
+    margin-bottom: 24px;
+    border: 1px solid #e3e3e3;
+}
+
+.individual-staff-member-inner-div {
+    display: flex;
+    align-items: flex-start;
+    gap: 28px;
+}
+
+.individual-staff-member-inner-div img {
+    flex: 0 0 auto;
+    width: 180px;
+    height: 248px;
+    object-fit: cover;
+}
+
+.individual-staff-member-data {
+    min-width: 0;
+    /* A column, so the order below matches the Staff page (tenure before qualifications)
+       without touching each page's markup */
+    display: flex;
+    flex-direction: column;
+}
+
+.individual-staff-member-data .staff-classroom { order: 1; }
+.individual-staff-member-data .staff-tenure { order: 2; }
+.individual-staff-member-data .staff-qualifications { order: 3; margin-top: 6px; }
+
+.individual-staff-member-data h1,
+.individual-staff-member-data h3 {
+    margin: 4px 0 12px 0;
+    font-size: 1.55rem;
+    font-weight: 600;
+    line-height: 1.3;
+    letter-spacing: normal;
+    color: #3d3d3d;
+}
+
+.individual-staff-member-data h3 a {
+    color: #a51417;
+    text-decoration: none;
+}
+
+.individual-staff-member-data h3 a:hover,
+.individual-staff-member-data h3 a:focus-visible {
+    text-decoration: underline;
+}
+
+.individual-staff-member-data p {
+    margin: 0 0 6px 0;
+}
+
+.individual-staff-member-data .staff-classroom {
+    font-size: 1.15rem;
+    font-weight: 600;
+    line-height: 1.4;
+    color: #3d3d3d;
+}
+
+.individual-staff-member-data .staff-tenure {
+    font-size: 1.1rem;
+    font-weight: 400;
+    line-height: 1.45;
+    color: #3d3d3d;
+}
+
+.individual-staff-member-data .staff-qualifications {
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.45;
+    color: #6b6b6b;
+}
+
+.individual-staff-member-data .staff-note {
+    font-size: 0.9rem;
+    font-style: italic;
+    font-weight: 400;
+    line-height: 1.4;
+    color: #6b6b6b;
+}

@@ -1,0 +1,305 @@
+@import url("common.css");
+@import url("side_menu.css");
+
+/* Topic pages extracted from the Parent Handbook and other documents */
+
+.handbook-topic h1 {
+    margin-bottom: 0.4em;
+}
+
+.handbook-topic .source-note {
+    font-size: 0.95em;
+    color: #555;
+    background-color: #f4f4f4;
+    border-left: 4px solid #3d3d3d;
+    padding: 8px 14px;
+    margin-bottom: 1.5em;
+}
+
+.handbook-topic .section-source {
+    font-size: 0.9em;
+    color: #666;
+    margin-top: -0.4em;
+    margin-bottom: 0.8em;
+}
+
+.handbook-topic section {
+    margin-bottom: 2em;
+}
+
+.handbook-topic h2 {
+    margin-bottom: 0.5em;
+}
+
+.handbook-topic h3 {
+    margin: 1em 0 0.3em 0;
+}
+
+.handbook-topic p {
+    line-height: 1.55;
+    margin-bottom: 0.8em;
+}
+
+.handbook-topic ul {
+    margin: 0 0 1em 1.5em;
+}
+
+.handbook-topic li {
+    line-height: 1.5;
+    margin-bottom: 0.3em;
+}
+
+.handbook-topic a {
+    color: #a51417;
+}
+
+/* School Hours page: day timeline, arrival/dismissal table, collapsed handbook text */
+.hours-page h2 {
+    font-family: "Libre Baskerville", "Times New Roman", serif;
+    font-size: 26px;
+    font-weight: 700;
+    color: #3d3d3d;
+    margin-top: 0.6em;
+}
+
+.hours-page section {
+    margin-bottom: 2.6em;
+}
+
+.handbook-topic.hours-page {
+    max-width: 1160px;
+}
+
+.day-timeline {
+    --label-width: 330px;
+    border: 1px solid #dadada;
+    border-radius: 6px;
+    padding: 0 28px 22px 28px;
+}
+
+/* Box header: section title and the days classes meet, on one line */
+.timeline-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 24px;
+    margin: 0 -28px 8px -28px;
+    padding: 18px 28px 14px 28px;
+    border-bottom: 2px solid #e3e3e3;
+}
+
+.hours-page .timeline-head h2 {
+    margin: 0;
+}
+
+.hours-page .timeline-head p {
+    margin: 0;
+    font-size: 19px;
+    font-weight: 600;
+    color: #3d3d3d;
+}
+
+/* Hour marks: each span sits at its time on the axis (--at) */
+.timeline-axis {
+    position: relative;
+    height: 34px;
+    margin-left: var(--label-width);
+    border-bottom: 2px solid #e3e3e3;
+}
+
+.timeline-axis span {
+    position: absolute;
+    bottom: 8px;
+    left: var(--at);
+    transform: translateX(-50%);
+    font-size: 16px;
+    color: #777;
+}
+
+.timeline-row {
+    display: grid;
+    grid-template-columns: var(--label-width) 1fr;
+    align-items: center;
+    min-height: 76px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.timeline-label {
+    font-size: 20px;
+    font-weight: 600;
+    color: #3d3d3d;
+    line-height: 1.3;
+}
+
+.timeline-label small {
+    display: block;
+    font-size: 16px;
+    font-weight: 400;
+    color: #666;
+}
+
+.timeline-track {
+    position: relative;
+    height: 50px;
+    background-image: linear-gradient(#f4f4f4, #f4f4f4);
+    background-size: 100% 2px;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* A bar spans from --start to --end on the axis */
+.timeline-track .bar {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: var(--start);
+    width: calc(var(--end) - var(--start));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: 600;
+    color: #fff;
+    white-space: nowrap;
+    border-right: 2px solid #fff;
+    box-sizing: border-box;
+}
+
+.bar.session {
+    background-color: #a51417;
+}
+
+.hours-table {
+    border-collapse: collapse;
+    width: 100%;
+    max-width: 760px;
+    margin-bottom: 1em;
+}
+
+.hours-table th,
+.hours-table td {
+    border: 1px solid #dadada;
+    padding: 12px 18px;
+    text-align: left;
+    font-size: 19px;
+    line-height: 1.4;
+}
+
+.hours-table thead th {
+    background-color: #3d3d3d;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.hours-table tbody th {
+    background-color: #f4f4f4;
+    color: #3d3d3d;
+}
+
+.hours-facts li {
+    font-size: 19px;
+}
+
+/* Full handbook text, collapsed under a one-line summary */
+.handbook-full summary {
+    cursor: pointer;
+    color: #a51417;
+    font-size: 17px;
+    margin-bottom: 0.6em;
+}
+
+.handbook-full p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+/* Parent Handbook table of contents */
+.handbook-toc h3 {
+    margin-top: 1.2em;
+}
+
+.handbook-toc ul {
+    list-style: none;
+    margin-left: 0;
+}
+
+.handbook-toc li {
+    padding: 4px 0;
+    border-bottom: 2px solid #eee;
+}
+
+.handbook-toc .page-ref {
+    color: #888;
+    font-size: 0.9em;
+}
+
+.handbook-toc .pdf-only {
+    color: #555;
+}
+
+/* Quick summary box at the top of a topic page */
+.handbook-topic .at-a-glance {
+    background-color: #fbf3f3;
+    border: 2px solid #a51417;
+    border-radius: 6px;
+    padding: 16px 22px 8px 22px;
+}
+
+.handbook-topic .at-a-glance h2 {
+    color: #a51417;
+}
+
+/* Classroom examples quoted from newsletters */
+.handbook-topic .example {
+    border: 1px solid #e2e2e2;
+    border-radius: 6px;
+    padding: 12px 18px;
+    margin-bottom: 14px;
+}
+
+.handbook-topic .example h3 {
+    margin-top: 0;
+}
+
+.handbook-topic .example blockquote {
+    border-left: 4px solid #007360;
+    margin: 0.5em 0;
+    padding: 4px 14px;
+    color: #333;
+    line-height: 1.55;
+}
+
+/* Source note sits at the bottom of the page, under the content */
+main > .source-note:last-child {
+    margin-top: 32px;
+}
+
+/* The passage that answers the page's question, outlined in WashU green */
+.answer-box {
+    border: 2px solid #007360;
+    border-radius: 6px;
+    padding: 18px 24px 8px;
+    margin: 4px 0 24px;
+    background-color: #fff;
+}
+
+.answer-box p {
+    color: #3d3d3d;
+    font-size: 1.15em;
+}
+
+.answer-box ul {
+    margin-top: 0.4em;
+}
+
+.answer-box li {
+    font-size: 1.1em;
+    color: #3d3d3d;
+    margin-bottom: 0.4em;
+}
+
+.answer-box ul.answer-list-2col {
+    columns: 2;
+    column-gap: 40px;
+}

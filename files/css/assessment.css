@@ -1,0 +1,74 @@
+@import url("handbook_topic.css");
+
+/* Assessment: one table, the parent's questions on the left, the school's answers on the right */
+main.assess-page {
+    max-width: 1100px;
+}
+
+.assess-table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 12px 0 20px;
+}
+
+.assess-table th,
+.assess-table td {
+    border: 1px solid #dadada;
+    padding: 16px 22px;
+    text-align: left;
+    vertical-align: top;
+    line-height: 1.55;
+}
+
+.assess-table th {
+    width: 220px;
+    background-color: #3d3d3d;
+    border-color: #5a5a5a;
+    color: #fff;
+    font-family: "Libre Baskerville", "Times New Roman", serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+.assess-table td {
+    background-color: #fff;
+    color: #3d3d3d;
+    font-size: 1.1em;
+}
+
+.assess-table td p {
+    margin: 0 0 0.6em;
+    font-size: 1em;
+}
+
+.assess-table td p:last-child {
+    margin-bottom: 0;
+}
+
+/* Conference dates folded away */
+.assess-dates summary {
+    cursor: pointer;
+    font-size: 1.05em;
+    font-weight: 600;
+    color: #3d3d3d;
+    padding: 6px 0;
+}
+
+.assess-dates summary:hover {
+    color: #a51417;
+}
+
+.dates-table {
+    border-collapse: collapse;
+    margin: 8px 0 12px;
+}
+
+.dates-table td {
+    border: 1px solid #dadada;
+    padding: 8px 16px;
+}
+
+.assess-page .source-note {
+    margin-top: 28px;
+    font-size: 0.95em;
+}

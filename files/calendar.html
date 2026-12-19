@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <link rel="stylesheet" type="text/css" href="files/css/calendar.css">
+  <title>
+    Calendar | Nursery School | Washington University in St. Louis
+  </title>
+</head>
+
+<body>
+  <ts-load data-name="header"></ts-load>
+  <div class="image-container"></div>
+  <div id="page-content">
+    <main class="cal-page">
+      <h1>Calendar</h1>
+      <div class="cal-intro">
+        <p>
+          Find out about important dates, holidays and family events for the
+          school year at the Washington University Nursery School.
+        </p>
+        <a class="download cal-print" href="downloads/2019-20-calendar.pdf" target="_blank">Download a printable version.</a>
+      </div>
+      <!-- Key: the source marks family/parent events with *; here they carry a green bar.
+           NO SCHOOL days are shaded. -->
+      <ul class="cal-key">
+        <li class="cal-key-family">Family/parent events</li>
+        <li class="cal-key-closed">No school</li>
+      </ul>
+      <div class="cal-months">
+        <section class="cal-month">
+          <h2>August, September</h2>
+          <table class="cal-table">
+            <tbody>
+              <tr class="cal-family">
+                <th scope="row">August 28 (Wednesday)</th>
+                <td>5:30 p.m. – Popsicles in the Park - Back to School</td>
+              </tr>
+              <tr>
+                <th scope="row">August 28, 29, 30 (Wednesday, Thursday, Friday)</th>
+                <td>Staff Orientation</td>
+              </tr>
+              <tr class="cal-family">
+                <th scope="row">September 3 (Tuesday)</th>
+                <td>Orientation for all parents and children (See
+                  <a href="files/orientation.html">orientation schedule</a>)</td>
+              </tr>
+              <tr>
+                <th scope="row">September 4, 5 (Wednesday, Thursday)</th>
+                <td>Orientation for children (Half of the class will attend on either day)</td>
+              </tr>
+              <tr>
+                <th scope="row">September 6 (Friday)</th>
+                <td>Start of regular school hours for all children</td>
+              </tr>
+              <tr>
+                <th scope="row">September 9 (Monday)</th>
+                <td>First day of Bear Tracks (afternoon program)</td>
+              </tr>
+              <tr>
+                <th scope="row">September 10 (Tuesday)</th>
+                <td>First day of Bear Tracks (morning program)</td>
+              </tr>
+              <tr class="cal-family">
+                <th scope="row">September TBD</th>
+                <td>WUNS Family Play Date, 3:15 p.m. – 5:00 p.m.</td>
+              </tr>
+              <tr>
+                <th scope="row">September 25 (Wednesday)</th>
+                <td>School Photos</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+        <section class="cal-month">
+          <h2>October</h2>
+          <table class="cal-table">
+            <tbody>
+              <tr class="cal-family">
+                <th scope="row">October 5 (Saturday)</th>
+                <td>11:30 a.m. – 1:30 p.m. – Open House for all classes and families</td>
+              </tr>
+              <tr class="cal-closed">
+                <th scope="row">October 18 (Friday)</th>
+                <td>NO SCHOOL – Professional Development Day</td>
+              </tr>
+              <tr class="cal-family">
+                <th scope="row">October 30 (Wednesday), 10:45am &amp; 2:15pm</th>
+                <td>Halloween celebration</td>
+              </tr>
+              <tr class="cal-closed">
+                <th scope="row">October 31 and November 1 (Thursday, Friday)</th>
+                <td>NO SCHOOL – Parent conferences</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+        <section class="cal-month">
+          <h2>November</h2>
+          <table class="cal-table">
+            <tbody>
+              <tr class="cal-family">
+                <th scope="row">November 22 (Friday)</th>
+                <td>Day for dads, grandparents, relatives and friends</td>
+              </tr>
+              <tr class="cal-closed">
+                <th scope="row">November 27, 28, 29 (Wednesday, Thursday, Friday)</th>
+                <td>NO SCHOOL – Thanksgiving holiday</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+        <section class="cal-month">
+          <h2>December</h2>
+          <table class="cal-table">
+            <tbody>
+              <tr>
+                <th scope="row">December 18 (Wednesday)</th>
+                <td>LAST DAY OF SCHOOL before Winter Recess</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+        <section class="cal-month">
+          <h2>January</h2>
+          <table class="cal-table">
+            <tbody>
+              <tr class="cal-closed">
+                <th scope="row">January 6 (Monday)</th>
+                <td>NO SCHOOL - Teacher Work Day</td>
+              </tr>
+              <tr>
+                <th scope="row">January 7 (Tuesday)</th>
+                <td>First day of school for 2020</td>
+              </tr>
+              <tr class="cal-closed">
+                <th scope="row">January 20 (Monday)</th>
+                <td>NO SCHOOL – Martin Luther King, Jr. Day</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+        <section class="cal-month">
+          <h2>February</h2>
+          <table class="cal-table">
+            <tbody>
+              <tr class="cal-family">
+                <th scope="row">February 6 (Thursday)</th>
+                <td>Family Night at the Magic House</td>
+              </tr>
+              <tr>
+                <th scope="row">February 13 (Thursday)</th>
+                <td>Valentine’s Day celebrations</td>
+              </tr>
+              <tr class="cal-closed">
+                <th scope="row">February 14 (Friday)</th>
+                <td>NO SCHOOL–Professional Development Day</td>
+              </tr>
+              <tr class="cal-closed">
+                <th scope="row">February 17 (Monday)</th>
+                <td>NO SCHOOL–President’s Day</td>
+              </tr>
+              <tr class="cal-family">
+                <th scope="row">February 29 (Saturday)</th>
+                <td>Art Event, Gallery Night, Parent Social</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+        <section class="cal-month">
+          <h2>March</h2>
+          <table class="cal-table">
+            <tbody>
+              <tr class="cal-closed">
+                <th scope="row">March 16 – 20 (Monday – Friday)</th>
+                <td>NO SCHOOL – Spring Break</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+        <section class="cal-month">
+          <h2>April</h2>
+          <table class="cal-table">
+            <tbody>
+              <tr class="cal-family">
+                <th scope="row">April – TBD</th>
+                <td>3:15 – 5 p.m. – WUNS Family Play Date St. L. C. H. helmet check</td>
+              </tr>
+              <tr class="cal-closed">
+                <th scope="row">April 10 (Friday)</th>
+                <td>NO SCHOOL – Teacher Conference Prep</td>
+              </tr>
+              <tr class="cal-closed">
+                <th scope="row">April 16, (Thursday, Friday)</th>
+                <td>NO SCHOOL – Parent conferences</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+        <section class="cal-month">
+          <h2>May</h2>
+          <table class="cal-table">
+            <tbody>
+              <tr class="cal-family">
+                <th scope="row">May 6 (Wednesday) 5:30pm</th>
+                <td>School Picnic at Shaw Park</td>
+              </tr>
+              <tr class="cal-family">
+                <th scope="row">May 8 (Friday) 10:45am &amp; 2:15pm</th>
+                <td>Day for mothers, grandparents, relatives and friends</td>
+              </tr>
+              <tr>
+                <th scope="row">May 13 (Wednesday)</th>
+                <td>LAST DAY OF SCHOOL</td>
+              </tr>
+              <tr>
+                <th scope="row">May 14, 15 (Thursday, Friday)</th>
+                <td>Staff meeting, year-end assessment and classroom clean up</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+      </div>
+    </main>
+  </div>
+  <ts-load data-name="footer"></ts-load>
+  <script src="scripts/js/app.js"></script>
+</body>
+
+</html>

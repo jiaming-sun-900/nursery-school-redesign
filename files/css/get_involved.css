@@ -1,0 +1,11 @@
+@import url("common.css");
+@import url("side_menu.css");
+.image-container {
+    background-size: 100% 900px;
+    background-image: url("https://nurseryschool.wustl.edu/files/2017/09/170914_jjn_nursery_school_008.jpg");
+}
+/* The event photos are shown at 299x199, but most source images are square (350x350,
+   150x150). Crop them to fit instead of stretching them. */
+.inner-item img {
+    object-fit: cover;
+}

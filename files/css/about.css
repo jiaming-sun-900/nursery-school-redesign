@@ -1,0 +1,31 @@
+@import url("common.css");
+@import url("side_menu.css");
+
+/* The photo next to the "Children come from a variety of countries..." paragraph sat
+   inline, so that paragraph started at the photo's bottom edge. Float it left so the
+   text wraps beside it, as on the original WordPress page. */
+.about-photo {
+    float: left;
+    margin: 6px 28px 16px 0;
+}
+
+/* Paragraphs after the photo stay in the text column beside it instead of wrapping
+   single words under the photo */
+.page-content p + p {
+    display: flow-root;
+}
+
+/* Keep the float inside the article */
+.page-content::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/* Link to the staff page, below the history text */
+.about-staff-link {
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 2px solid #dadada;
+    font-size: 1.15rem;
+}

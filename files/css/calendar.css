@@ -1,0 +1,166 @@
+@import url("common.css");
+
+/* Short photo band so the first months show without scrolling */
+.image-container {
+    height: 25vh;
+    max-height: 240px;
+    background-image: url("https://nurseryschool.wustl.edu/files/2017/09/170914_jjn_nursery_school_008.jpg");
+    background-size: cover;
+    background-position: center 40%;
+}
+
+.cal-page {
+    max-width: 1160px;
+    margin: 30px auto 40px;
+    padding: 0 24px;
+    box-sizing: border-box;
+}
+
+.cal-page h1 {
+    margin-bottom: 12px;
+}
+
+/* Intro sentence with the printable PDF as a button beside it */
+.cal-intro {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding-bottom: 18px;
+    border-bottom: 2px solid #dadada;
+}
+
+.cal-intro p {
+    margin: 0;
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+main .cal-intro a.cal-print {
+    flex: none;
+    padding: 9px 18px;
+    border: 2px solid #a51417;
+    border-radius: 4px;
+    color: #a51417;
+    font-size: 16px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+main .cal-intro a.cal-print:hover {
+    background-color: #a51417;
+    color: #fff;
+}
+
+/* Key */
+.cal-key {
+    display: flex;
+    gap: 28px;
+    list-style: none;
+    margin: 16px 0 20px 0;
+    padding: 0;
+    font-size: 16px;
+    color: #3d3d3d;
+}
+
+.cal-key li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.cal-key li::before {
+    content: "";
+    display: inline-block;
+    width: 22px;
+    height: 16px;
+    border: 1px solid #dadada;
+}
+
+.cal-key-family::before {
+    border-left: 5px solid #007360 !important;
+}
+
+.cal-key-closed::before {
+    background-color: #f6e8e8;
+}
+
+/* Months: two columns of month tables, in order down each column */
+.cal-months {
+    column-count: 2;
+    column-gap: 32px;
+}
+
+.cal-month {
+    break-inside: avoid;
+    margin: 0 0 24px 0;
+    border: 1px solid #dadada;
+}
+
+.cal-page .cal-month h2 {
+    margin: 0;
+    padding: 10px 16px;
+    background-color: #3d3d3d;
+    color: #fff;
+    font-family: "Libre Baskerville", "Times New Roman", serif;
+    font-size: 19px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.cal-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.cal-table th,
+.cal-table td {
+    padding: 9px 14px;
+    border-top: 1px solid #e3e3e3;
+    text-align: left;
+    vertical-align: top;
+    font-size: 16px;
+    line-height: 1.4;
+    color: #3d3d3d;
+}
+
+.cal-table tr:first-child th,
+.cal-table tr:first-child td {
+    border-top: none;
+}
+
+.cal-table th {
+    width: 42%;
+    font-weight: 600;
+    border-left: 5px solid transparent;
+}
+
+.cal-table tr.cal-family th {
+    border-left-color: #007360;
+}
+
+.cal-table tr.cal-closed th,
+.cal-table tr.cal-closed td {
+    background-color: #f6e8e8;
+}
+
+.cal-table tr.cal-closed td {
+    font-weight: 600;
+    color: #a51417;
+}
+
+@media (max-width: 900px) {
+    .cal-months {
+        column-count: 1;
+    }
+
+    .cal-intro {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+/* Links in table cells match links in paragraphs */
+.cal-table td a {
+    color: #a51417;
+}

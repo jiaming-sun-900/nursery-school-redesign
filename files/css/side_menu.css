@@ -1,0 +1,13 @@
+/* Main text layout for the pages that import this file (the former side-menu pages).
+   The section side menus were removed (Sept 26); the top navigation is the only menu.
+   Long text reads better in a narrower column, so the main text is a centered column of
+   at most 960px (60px side margins on narrower windows). Tables and images keep their own
+   styles; width: 100% tables fill the column.
+   display: flow-root keeps margins inside main, as the old float did, so pages that set
+   their own main width (curriculum_overview) keep exactly the same layout. */
+main {
+    margin: 40px auto 120px auto;
+    width: calc(100% - 120px);
+    max-width: 960px;
+    display: flow-root;
+}

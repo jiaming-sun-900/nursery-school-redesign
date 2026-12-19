@@ -1,0 +1,140 @@
+@import url("handbook_topic.css");
+
+.song-list {
+    columns: 2;
+    margin-left: 1.5em;
+}
+
+.song {
+    border-top: 2px solid #ddd;
+    padding-top: 1em;
+}
+
+.song-table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-bottom: 0.5em;
+}
+
+.song-table th,
+.song-table td {
+    border: 1px solid #e2e2e2;
+    padding: 0.5em 0.8em;
+    text-align: left;
+    vertical-align: top;
+    line-height: 1.5;
+}
+
+.song-table thead th {
+    background-color: #3d3d3d;
+    color: #eee;
+}
+
+.song-table td:first-child {
+    width: 55%;
+}
+
+.song-table td:last-child {
+    color: #555;
+    font-size: 0.95em;
+}
+
+.lyrics-only p {
+    line-height: 1.5;
+}
+
+.back-to-top {
+    font-size: 0.9em;
+}
+
+/* Keep in-page jump targets below the sticky MTurk task banner */
+.handbook-topic section {
+    scroll-margin-top: 70px;
+}
+
+/* Page headings, matching School Hours */
+.handbook-topic h2 {
+    font-family: "Libre Baskerville", "Times New Roman", serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: #3d3d3d;
+}
+
+#lessons,
+#song-list {
+    margin-bottom: 2em;
+}
+
+/* Lessons: one row per lesson, PDF and lyrics link side by side */
+.lesson-table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.lesson-table th,
+.lesson-table td {
+    border: 1px solid #dadada;
+    padding: 10px 16px;
+    text-align: left;
+    vertical-align: top;
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+.lesson-table thead th {
+    background-color: #3d3d3d;
+    border-color: #3d3d3d;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.lesson-table td.lesson-no {
+    width: 70px;
+    text-align: center;
+    font-weight: 700;
+    background-color: #f4f4f4;
+}
+
+.lesson-table a {
+    color: #a51417;
+}
+
+/* Song list: 3-column grid, Spanish title + topic */
+.song-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.song-grid li {
+    border: 1px solid #dadada;
+    padding: 8px 12px;
+}
+
+.song-grid a {
+    display: block;
+    color: #a51417;
+    font-weight: 600;
+}
+
+.song-grid span {
+    font-size: 0.9em;
+    color: #666;
+}
+
+.song-credit {
+    font-size: 0.9em;
+    color: #666;
+    margin-top: -0.4em;
+    margin-bottom: 0.8em;
+}
+
+.lesson-order {
+    font-size: 0.95em;
+    color: #666;
+    margin: -0.3em 0 0.8em 0;
+}

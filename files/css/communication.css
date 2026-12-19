@@ -1,0 +1,29 @@
+@import url("handbook_topic.css");
+
+/* Parent-Teacher Communication: how the school keeps in touch comes first, large, in a box */
+main.comm-page {
+    max-width: 1000px;
+}
+
+.comm-page h2 {
+    font-family: "Libre Baskerville", "Times New Roman", serif;
+}
+
+.comm-answer {
+    border: 1px solid #dadada;
+    padding: 20px 24px;
+    font-size: 1.3em !important;
+    line-height: 1.6 !important;
+    color: #3d3d3d;
+}
+
+.comm-page section + section {
+    border-top: 2px solid #dadada;
+    margin-top: 32px;
+    padding-top: 20px;
+}
+
+.comm-page .source-note {
+    margin-top: 32px;
+    font-size: 0.95em;
+}

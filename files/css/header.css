@@ -1,0 +1,328 @@
+/* Libre Baskerville for the site title */
+@import url("https://fonts.googleapis.com/css2?family=Libre+Baskerville&display=swap");
+
+header {
+    overflow: auto;
+}
+
+/* The site header must not clip the dropdown menus */
+header[role="banner"] {
+    overflow: visible;
+    background-color: white;
+    border-bottom: 2px solid #e3e3e3;
+}
+
+#wustl-branding {
+    background-color: #a51417;
+    height: 2.625rem;
+    overflow: hidden;
+    padding-left: 4%;
+    padding-top: 7px;
+}
+
+.container {
+    width: 92%;
+    max-width: 71em;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* One row: site title on the left, menu on the right. The menu items stretch to the full
+   row height so the hover bar sits on the header's bottom edge.
+   Side padding is 4%, the same as #wustl-branding's padding-left, so the title starts exactly
+   below the WashU logo and the right edge mirrors it. */
+header[role="banner"] > .header-row {
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
+    column-gap: 16px;
+    width: auto;
+    max-width: none;
+    margin: 0;
+    padding: 0 4%;
+}
+
+#washu-logo {
+    width: 256px;
+}
+
+/* The link contains only text (the router reads e.target.href) */
+.site-title {
+    display: block;
+    flex: 0 0 auto;
+    align-self: center;
+    padding: 16px 0;
+    font-family: "Libre Baskerville", "Times New Roman", serif;
+    font-size: 2.5rem;
+    font-weight: 400;
+    line-height: 1.2;
+    color: #3d3d3d;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.site-title:hover {
+    color: #a51417;
+    text-decoration: underline;
+}
+
+
+/* Navbar
+   Items keep their natural width. Hover and open states change only colors (label and the
+   bottom bar); font-size, padding and borders stay the same so nothing moves. */
+
+/* Space between labels: 12px from the item padding, plus a gap that grows with the window:
+   0 at 1400px, 6px at 1440px (18px between labels), capped at 36px (48px between labels)
+   from 1640px.
+   The negative right margin puts the last label's right edge, not its padding, on the 4% line. */
+.navbar {
+    display: flex;
+    flex: 0 1 auto;
+    column-gap: clamp(0px, (100vw - 1400px) * 0.15, 36px);
+    margin-right: -6px;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+.navbar > .nav-item {
+    display: flex;
+    flex: 0 0 auto;
+}
+
+/* First-level buttons (plain links and dropdown buttons look the same) */
+
+.nav-item > .nav-link,
+.nav-item > .dropbtn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1 1 auto;
+    box-sizing: border-box;
+    min-height: 48px;
+    overflow: hidden;
+    padding: 0 6px;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 24px;
+    color: #3d3d3d;
+    text-decoration: none;
+    white-space: nowrap;
+    background-color: transparent;
+}
+
+/* Hover/open: label turns red and a 3px red bar appears at the bottom (inset shadow, so the
+   size does not change) */
+.nav-item > .nav-link:hover,
+.nav-item > .nav-link:focus-visible,
+.dropdown:hover > .dropbtn,
+.dropdown:focus-within > .dropbtn {
+    color: #a51417;
+    box-shadow: inset 0 -3px 0 #a51417;
+}
+
+/* Dropdown buttons have no href (they only open their menu), so set the pointer explicitly */
+.nav-item > .dropbtn {
+    cursor: pointer;
+}
+
+/* Chevron marks buttons that open a menu; it points up while the menu is open */
+
+.dropdown > .dropbtn::after {
+    content: "";
+    flex: 0 0 auto;
+    width: 7px;
+    height: 7px;
+    margin-left: 9px;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: translateY(-2px) rotate(45deg);
+    transition: transform 0.15s;
+}
+
+.dropdown:hover > .dropbtn::after,
+.dropdown:focus-within > .dropbtn::after {
+    transform: translateY(2px) rotate(225deg);
+}
+
+/* The dropdown container */
+
+.dropdown {
+    position: relative;
+}
+
+/* Dropdown menu (hidden by default)
+   Menus are as wide as their content and at least as wide as their button. Item text uses the
+   same font and size as the menu bar (18px), in regular weight. */
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: max-content;
+    min-width: 100%;
+    box-sizing: border-box;
+    padding: 12px 0;
+    background-color: white;
+    border-top: 2px solid #e3e3e3;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18);
+    z-index: 100;
+}
+
+/* The last menu opens toward the left so it stays on screen */
+.navbar > .nav-item:last-child .dropdown-content {
+    left: auto;
+    right: 0;
+}
+
+/* Links inside the dropdown */
+
+.dropdown-content a {
+    display: block;
+    padding: 10px 28px;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 24px;
+    color: #3d3d3d;
+    text-align: left;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.dropdown-content a:hover,
+.dropdown-content a:focus-visible {
+    background-color: #f3f3f3;
+    color: #a51417;
+}
+
+/* Group heading: non-clickable, red, small caps style */
+.dropdown-heading {
+    display: block;
+    padding: 8px 28px 8px 28px;
+    font-size: 15px;
+    line-height: 20px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #a51417;
+    white-space: nowrap;
+    cursor: default;
+}
+
+/* Menus with several groups show the groups side by side as columns, separated by a thin
+   2px vertical line. */
+.dropdown-columns {
+    padding: 16px 0;
+}
+
+.dropdown:hover > .dropdown-content.dropdown-columns,
+.dropdown:focus-within > .dropdown-content.dropdown-columns {
+    display: flex;
+    align-items: flex-start;
+}
+
+/* Columns stretch to the menu's height so every divider line runs the full height */
+.dropdown-columns > .dropdown-group {
+    align-self: stretch;
+    padding: 0 12px;
+}
+
+.dropdown-columns > .dropdown-group + .dropdown-group {
+    border-left: 2px solid #e3e3e3;
+}
+
+/* A second group in the same column gets space above its heading */
+.dropdown-group > a + .dropdown-heading {
+    margin-top: 14px;
+}
+
+/* Classrooms & Hours has three columns, too wide to start at its button's left edge. In the
+   one-row header the menu is centered under its button; in the two-row header (below) it
+   starts at the left edge of the menu row. */
+#nav-classrooms-hours + .dropdown-content {
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* A group without a heading starts level with the first link of the other columns
+   (heading height = 20px line + 2 x 8px padding) */
+.dropdown-columns > .dropdown-group.no-heading {
+    padding-top: 36px;
+}
+
+/* Show the dropdown menu on hover or keyboard focus */
+
+.dropdown:hover .dropdown-content,
+.dropdown:focus-within .dropdown-content {
+    display: block;
+}
+
+/* A menu kept open by a click (focus) closes while the pointer is on another menu button,
+   so two menus never show at once */
+.navbar:hover > .dropdown:focus-within:not(:hover) > .dropdown-content {
+    display: none;
+}
+
+.navbar:hover > .dropdown:focus-within:not(:hover) > .dropbtn {
+    color: #3d3d3d;
+    box-shadow: none;
+}
+
+.navbar:hover > .dropdown:focus-within:not(:hover) > .dropbtn::after {
+    transform: translateY(-2px) rotate(45deg);
+}
+
+/* Narrower screens: the title and the menu no longer fit on one row (about 1276px of row is
+   needed: title 317 + gap 16 + nav 943; at 1400px the row is 1288px), so the menu moves to a
+   full-width row below the title. Items share the extra width; labels never wrap. */
+@media (max-width: 1399px) {
+    header[role="banner"] > .header-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    /* Keep the title link only as wide as its text */
+    .site-title {
+        align-self: flex-start;
+        padding-bottom: 8px;
+    }
+
+    .navbar {
+        column-gap: 0;
+        margin-right: 0;
+        border-top: 2px solid #e3e3e3;
+    }
+
+    .navbar > .nav-item {
+        flex: 1 1 auto;
+    }
+
+    /* The Classrooms & Hours menu is positioned against the whole menu row */
+    .navbar {
+        position: relative;
+    }
+
+    .navbar > .dropdown:has(> #nav-classrooms-hours) {
+        position: static;
+    }
+
+    #nav-classrooms-hours + .dropdown-content {
+        left: 0;
+        min-width: 0;
+        transform: none;
+    }
+}
+
+/* Smaller labels where 18px no longer fits on the menu row */
+@media (max-width: 1079px) {
+    .nav-item > .nav-link,
+    .nav-item > .dropbtn {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 979px) {
+    .nav-item > .nav-link,
+    .nav-item > .dropbtn {
+        font-size: 15px;
+    }
+}

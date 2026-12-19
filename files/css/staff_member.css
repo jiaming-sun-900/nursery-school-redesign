@@ -1,0 +1,4 @@
+@import url("common.css");
+@import url("staff_entry.css");
+/* Same centered 960px text column as the other content pages */
+@import url("side_menu.css");

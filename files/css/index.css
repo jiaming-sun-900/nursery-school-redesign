@@ -1,0 +1,104 @@
+@import url("common.css");
+
+/* Home page photo. The home page fits in one window when it can: the photo is a flex item
+   of #html-loc (a column at least as tall as the window, see footer.css) and takes whatever
+   height is left after the header, the intro and the footer, between 160px and 450px. On a
+   short window it keeps 160px and the page scrolls. Cropped without distortion and kept on
+   the children's faces (upper part of the photo). */
+#home-hero {
+    display: block;
+    flex: 1 1 0;
+    width: 100%;
+    height: auto;
+    min-height: 160px;
+    max-height: 450px;
+    object-fit: cover;
+    object-position: 50% 20%;
+}
+
+/* Slightly tighter than the 40px used on other pages, so the home page fits one window */
+main {
+    margin: 32px 60px;
+}
+
+/* Intro: philosophy on the left, Visit Our School card on the right, equal widths. The row is at most
+   1200px wide and centered, so lines stay readable on wide screens. */
+.home-intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 56px;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto; /* main's own 40px margins give the spacing */
+}
+
+/* The heading is vertically centered against the card */
+.home-philosophy h2 {
+    font-family: "Libre Baskerville", "Times New Roman", serif;
+    font-size: 1.4rem;
+    font-weight: 400;
+    line-height: 1.65;
+    color: #3d3d3d;
+    margin-bottom: 0;
+    text-wrap: balance; /* even line lengths, no single word on the last line */
+}
+
+#visit-our-school {
+    background-color: #eee;
+    padding: 36px 40px;
+}
+
+#visit-our-school h1 {
+    font-family: "Libre Baskerville", "Times New Roman", serif;
+    font-size: 2rem;
+    font-weight: 400;
+    line-height: 1.25;
+    color: #3d3d3d;
+    margin-bottom: 20px;
+}
+
+#visit-our-school p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 28px;
+}
+
+/* Buttons: on hover it fills red and lifts slightly (transform and shadow only,
+   so nothing around it moves) */
+/* Two buttons side by side: Contact Us and School Hours */
+.visit-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+#visit-our-school a {
+    display: inline-block;
+    padding: 10px 26px;
+    border: 2px solid #a51417;
+    border-radius: 6px;
+    font-size: 1.05rem;
+    font-weight: 600;
+    line-height: 1.2;
+    color: #a51417;
+    text-decoration: none;
+    background-color: transparent;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+#visit-our-school a:hover,
+#visit-our-school a:focus-visible {
+    background-color: #a51417;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(165, 20, 23, 0.25);
+}
+
+/* Narrower windows: stack the card under the text */
+@media (max-width: 1099px) {
+    .home-intro {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+}
