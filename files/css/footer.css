@@ -18,7 +18,7 @@
 #html-loc {
     display: flex;
     flex-direction: column;
-    min-height: calc(100vh - 43px);
+    min-height: 100vh; /* display copy: no 43px testing banner */
 }
 
 #html-loc > ts-load:has(> footer) {
